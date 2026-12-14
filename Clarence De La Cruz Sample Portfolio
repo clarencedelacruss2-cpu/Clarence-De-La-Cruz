@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarence De La Cruz | Virtual Assistant</title>
+<style>
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:#F4F6FC;color:#101B33;line-height:1.55}
+header{background:#101B33;color:#fff;padding:56px 16px}
+.wrap{max-width:800px;margin:0 auto}
+main{padding:16px 16px 56px}
+h1{font-size:clamp(32px,7vw,52px);line-height:1.1;margin:8px 0 16px}
+section{background:#fff;border-radius:16px;padding:24px;margin-top:24px}
+h2{margin-top:0}
+.tag{color:#8A4B00;font-weight:600;font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #D6DDEF;vertical-align:top}
+.btn{display:inline-block;background:#FFB25C;color:#101B33;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none}
+blockquote{margin:8px 0 16px;padding:12px 16px;background:#F4F6FC;border-radius:10px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>Clarence De La Cruz · Based in the Philippines</div>
+<h1>Customer Support &amp; Virtual Assistant</h1>
+<p>I have 1 year of experience as an executive assistant. I handle the day-to-day tasks so you can focus on your business.</p>
+<a class="btn" href="mailto:clarencedelacruss@gmail.com">Email me</a>
+</div></header>
+<main class="wrap">
+<section><h2>Services</h2>
+<ul><li>Customer support through email and chat</li><li>Inbox management and follow-ups</li><li>Calendar management and scheduling</li><li>Data entry and record updates</li><li>General admin tasks</li></ul></section>
+
+<section><div class="tag">SAMPLE PROJECT · Fictional business: Sample Home Co.</div><h2>Inbox Triage System</h2>
+<div class="scroll"><table>
+<thead><tr><th>Email</th><th>Label</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>"My order arrived damaged"</td><td>Urgent</td><td>Reply the same day, ask for a photo, alert the owner</td></tr>
+<tr><td>"Can we move Friday's call?"</td><td>Schedule</td><td>Offer two new times</td></tr>
+<tr><td>"Where is my order?"</td><td>Customer</td><td>Check tracking and send an update</td></tr>
+<tr><td>"Invoice attached"</td><td>Finance</td><td>File it and flag it for payment approval</td></tr>
+<tr><td>Promotional newsletter</td><td>Low priority</td><td>Archive</td></tr>
+</tbody></table></div></section>
+
+<section><div class="tag">SAMPLE PROJECT · Fictional business owner</div><h2>Weekly Calendar Plan</h2>
+<ul>
+<li><b>Monday:</b> 9:00–10:00 weekly planning, 10:30–12:00 focus time</li>
+<li><b>Tuesday:</b> 1:00–3:00 client calls with 15-minute breaks</li>
+<li><b>Wednesday:</b> 9:00–12:00 focus time, no meetings</li>
+<li><b>Thursday:</b> 1:00–2:00 supplier call, 2:30–3:30 team check-in</li>
+<li><b>Friday:</b> 10:00–11:00 weekly review and next week's priorities</li>
+</ul></section>
+
+<section><div class="tag">SAMPLE PROJECT · Fictional business: Sample Home Co.</div><h2>Customer Support Replies</h2>
+<b>Late order</b><blockquote>Hi [Name], I'm sorry your order is taking longer than expected. I'm checking its status now and will update you by [time].</blockquote>
+<b>Damaged item</b><blockquote>Hi [Name], I'm sorry your item arrived damaged. Please send a photo and your order number so we can review it and arrange the next step.</blockquote>
+<b>Refund request</b><blockquote>Hi [Name], thanks for reaching out. I've received your refund request and I'm reviewing it against our policy. I'll update you by [date].</blockquote></section>
+</main>
+</body>
+</html>
